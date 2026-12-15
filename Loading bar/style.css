@@ -1,0 +1,43 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#main{
+    background-color: #E8D2C4;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+
+}
+#parent{
+    background-color: #F7EFE7;
+    color: darkgray;
+    border: 3px solid black; 
+    border-radius: 10px;
+    width: 500px;
+    height: 60px;
+    overflow: hidden;
+   
+}
+
+#child{
+   background-color: chartreuse;
+   height: 60px;
+   width: 0;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+}
+
+#text{
+    position: absolute;
+    font-size: 25px;
+    margin-left: 12%;
+    margin-right: 12%;
+    margin-top: 10px;
+}
