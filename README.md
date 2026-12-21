@@ -8,8 +8,7 @@ A simple and interactive Loading Bar project created using HTML, CSS, and JavaSc
 * Clean and simple interface
 
 # Project Preview
-
-
+![JavaScript Loading Bar](./loading%20bar%20preview.png)
 
 # Technologies Used
 
